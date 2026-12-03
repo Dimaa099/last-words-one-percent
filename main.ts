@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I held on to my last 1% just to tell you: your screen time today was 9 hours 41 minutes.";
+  "I spent my last 1% on this: your screen time today was 9 hours 41 minutes. I died doing the math.";
 
 // Gate validation (mirrors the sealed scorer's checks).
 if (LINE.length < 1 || LINE.length > 200) {
